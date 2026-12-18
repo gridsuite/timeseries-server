@@ -1,6 +1,9 @@
 spring:
   application:
     name: timeseries-server
+  http:
+    converters:
+      preferred-json-mapper: jackson2
 
 powsybl-ws:
   database:
